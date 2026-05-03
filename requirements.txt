@@ -1,0 +1,8 @@
+openai
+pypdf
+pdfplumber
+numpy
+mcp
+fastapi
+uvicorn
+python-dotenv
